@@ -1,0 +1,28 @@
+{
+  "name": "starlight-llms-recipe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "llms.txt, .md twins and an alternate link for any Starlight site.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    "./twins": "./src/twins.mjs",
+    "./llms-txt": "./src/llms-txt.mjs",
+    "./next-steps": "./src/next-steps.mjs",
+    "./kinds": "./src/kinds.mjs",
+    "./Head.astro": "./src/Head.astro"
+  },
+  "bin": {
+    "starlight-llms-postbuild": "./src/postbuild.mjs"
+  },
+  "peerDependencies": {
+    "@astrojs/starlight": ">=0.41",
+    "astro": ">=7"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

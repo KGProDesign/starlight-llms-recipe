@@ -1,0 +1,10 @@
+---
+// Starlight's default head plus <link rel="alternate" type="text/markdown"> to the page's twin.
+// Register it in astro.config.mjs: starlight({ components: { Head: "./src/components/Head.astro" } }) with that
+// file re-exporting this one, or copy it.
+import Default from "@astrojs/starlight/components/Head.astro";
+import { alternateHref } from "./twins.mjs";
+---
+
+<Default />
+<link rel="alternate" type="text/markdown" href={alternateHref(Astro.locals.starlightRoute.id)} />
